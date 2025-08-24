@@ -1,0 +1,290 @@
+BODY{
+    background-color: #0f172a;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+   
+}
+/* header section */
+header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            padding-left: 6rem;
+            padding-right: 6rem;
+            position: fixed;
+            z-index: 1;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            
+        }
+        nav{
+            padding-left: 700px;
+        }
+        nav a:hover {
+            border: 1px solid;
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-bottom: 3px;
+            background-color: lightblue;
+            color: black;
+            border-radius: 30px;
+           
+        }
+
+        /* home section */
+
+        section{
+            
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            height:87vh;
+             box-sizing: border-box;
+        }
+        .home-1{
+          
+            padding-top: 100px;
+            padding-left: 150px;
+        }
+        .s1{
+            color: white;
+            font-size:50px;
+        }
+        .s2{
+            color: white;
+            font-size: 60px;
+        }
+        .s3 {
+            color: white;
+            font-size: 50px;
+        }
+        .s4{
+            color: aqua;
+            font-size: 50px;
+        }
+        .s5{
+          color: white;
+            font-size: 20px;  
+        }
+        .social a{
+            color: aqua;
+            border: 3px solid aqua;
+            border-radius: 50%;
+            padding: 10px;
+            margin: 20px;
+            font-size: 15px;
+           
+        }
+        .cv{
+            color: blue;
+            margin-top: 10px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            border-radius: 30px;
+            padding-left: 20px;
+            padding-right: 20px;
+            background-color: aqua;
+            font-size: 15px;
+        }
+        .cv:hover {
+            background-color: #2563eb;
+            color: whitesmoke;
+            box-shadow: 0 0 20px #3b5690;
+
+        }
+       
+        .social a:hover{
+            transform: scale(1,1);
+        }
+        .home-2{
+           
+            padding-top: 120px;
+        }
+        .home-2 img{
+            border-radius: 50%;
+            
+        }
+
+
+        /* about section */
+        .about{
+            height: 100vh;
+             box-sizing: border-box;
+            padding-left: 150px;
+            padding-top: 250px;
+            display:grid;
+            grid-template-columns: 1fr 2fr;
+            
+        }
+        .about-1{
+            border: 2px solid aqua;
+            width: 250px;
+            height: 250px;
+            padding: 5px;
+            border-radius: 20px;
+            
+        }
+        .about-1 img{
+            border-radius: 20px;
+            
+        }
+       
+        .about-2{
+            color: white;
+            padding-right: 100px;
+        }
+        .a1{
+            font-size: 40px;
+        }
+        .aa{
+            color: aqua;
+        }
+        .a2{
+            font-size: 30px;
+        }
+        .a3{
+            font-family: 20px;
+            
+        }
+
+        /* services section */
+
+        .services{
+            height: 100vh;
+            box-sizing: border-box;
+            padding-top: 150px;
+            
+            
+        }
+      .services-1{
+        color: white;
+        font-size: 30px;
+        
+      
+      }
+      .sss{
+        padding-left: 45%;
+        /* align-items: center; */
+        
+      }
+      .ss{
+        color: aqua;
+      }
+      .my{
+        color: white;
+        display: grid;
+        grid-template-columns: repeat(3, 3fr);
+        gap: 100px;
+        margin-left: 100px;
+        margin-right: 100px;
+        text-align: center;
+        
+      }
+      .web{
+        font-size: 30px;
+        
+      }
+      .sql{
+        background-color: rgba(77, 76, 81, 0.458);
+        border-radius: 10px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        padding-right: 20px;
+        padding-left: 20px;
+      }
+      .sql i{
+        font-size: 50px;
+        color: aqua;
+
+      }
+
+      /* skills-section */
+
+      .skills-section{
+        color: white;
+        height: 100vh;
+        padding-top: 200px;
+        box-sizing: border-box;
+        
+      }
+      .skill-container{
+        padding-top: 50px;
+        display: grid;
+        grid-template-columns: repeat(2, 3fr);
+        grid-template-rows: repeat(2. 3fr);
+        padding-left: 200px;
+        gap: 20px;
+      }
+      progress{
+        width: 400px;
+        height: 10px;
+        appearance: none;
+      }
+      progress::-webkit-progress-value{
+        background-color:aqua;
+        border-radius: 10px;
+      }
+      progress::-webkit-progress-bar{
+        border-radius: 10px;
+      }
+      .skills-section .services-1{
+        font-size: 50px;
+        
+      }
+      
+      /* contact me section */
+
+      .contact{
+        height: 100vh;
+        box-sizing: border-box;
+        color: white;
+        padding-top: 100px;
+      }
+     form{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: space-between;
+        padding-right: 300px;
+        padding-left: 300px;
+        padding-top: 50px;
+     }
+     .half-width{
+        width: 48%;
+     }
+     input, textarea{
+        width: 100%;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 2px;
+         border-radius: 10px;
+         background-color: rgba(77, 76, 81, 0.458);
+        border: none;
+        
+        
+     }
+     textarea{
+        height: 200px;
+     }
+     .contact .cv{
+       margin-left: 45%;
+     }
+
+     footer{
+        display: flex;
+        justify-content: space-between;
+        color: white;
+        background-color: rgba(77, 76, 81, 0.458);
+       padding-right: 20px;
+        padding-left:50px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+     }
+     footer .scroll{
+        color: white;
+        background-color: skyblue;
+        border: 2px solid aqua;
+     }
